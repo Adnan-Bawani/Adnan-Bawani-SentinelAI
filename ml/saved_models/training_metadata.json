@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-09-30 20:27:25",
+  "train_samples": 540592,
+  "features_count": 67,
+  "classes_count": 15,
+  "models": {
+    "random_forest": {
+      "training_time_seconds": 23.33,
+      "n_estimators": 100,
+      "saved_file": "random_forest.joblib"
+    },
+    "xgboost": {
+      "training_time_seconds": 60.72,
+      "n_estimators": 100,
+      "saved_file": "xgboost.joblib"
+    }
+  }
+}

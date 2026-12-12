@@ -1,0 +1,201 @@
+{
+  "total_files": 8,
+  "total_rows": 2830743,
+  "total_columns": 79,
+  "columns": [
+    "Destination Port",
+    "Flow Duration",
+    "Total Fwd Packets",
+    "Total Backward Packets",
+    "Total Length of Fwd Packets",
+    "Total Length of Bwd Packets",
+    "Fwd Packet Length Max",
+    "Fwd Packet Length Min",
+    "Fwd Packet Length Mean",
+    "Fwd Packet Length Std",
+    "Bwd Packet Length Max",
+    "Bwd Packet Length Min",
+    "Bwd Packet Length Mean",
+    "Bwd Packet Length Std",
+    "Flow Bytes/s",
+    "Flow Packets/s",
+    "Flow IAT Mean",
+    "Flow IAT Std",
+    "Flow IAT Max",
+    "Flow IAT Min",
+    "Fwd IAT Total",
+    "Fwd IAT Mean",
+    "Fwd IAT Std",
+    "Fwd IAT Max",
+    "Fwd IAT Min",
+    "Bwd IAT Total",
+    "Bwd IAT Mean",
+    "Bwd IAT Std",
+    "Bwd IAT Max",
+    "Bwd IAT Min",
+    "Fwd PSH Flags",
+    "Bwd PSH Flags",
+    "Fwd URG Flags",
+    "Bwd URG Flags",
+    "Fwd Header Length",
+    "Bwd Header Length",
+    "Fwd Packets/s",
+    "Bwd Packets/s",
+    "Min Packet Length",
+    "Max Packet Length",
+    "Packet Length Mean",
+    "Packet Length Std",
+    "Packet Length Variance",
+    "FIN Flag Count",
+    "SYN Flag Count",
+    "RST Flag Count",
+    "PSH Flag Count",
+    "ACK Flag Count",
+    "URG Flag Count",
+    "CWE Flag Count",
+    "ECE Flag Count",
+    "Down/Up Ratio",
+    "Average Packet Size",
+    "Avg Fwd Segment Size",
+    "Avg Bwd Segment Size",
+    "Fwd Header Length.1",
+    "Fwd Avg Bytes/Bulk",
+    "Fwd Avg Packets/Bulk",
+    "Fwd Avg Bulk Rate",
+    "Bwd Avg Bytes/Bulk",
+    "Bwd Avg Packets/Bulk",
+    "Bwd Avg Bulk Rate",
+    "Subflow Fwd Packets",
+    "Subflow Fwd Bytes",
+    "Subflow Bwd Packets",
+    "Subflow Bwd Bytes",
+    "Init_Win_bytes_forward",
+    "Init_Win_bytes_backward",
+    "act_data_pkt_fwd",
+    "min_seg_size_forward",
+    "Active Mean",
+    "Active Std",
+    "Active Max",
+    "Active Min",
+    "Idle Mean",
+    "Idle Std",
+    "Idle Max",
+    "Idle Min",
+    "Label"
+  ],
+  "column_consistency": true,
+  "unique_labels": [
+    "B - E - N - I - G - N",
+    "D - D - o - S",
+    "P - o - r - t - S - c - a - n",
+    "B - o - t",
+    "I - n - f - i - l - t - r - a - t - i - o - n",
+    "W - e - b - A - t - t - a - c - k - B - r - u - t - e - F - o - r - c - e",
+    "W - e - b - A - t - t - a - c - k - X - S - S",
+    "W - e - b - A - t - t - a - c - k - S - q - l - I - n - j - e - c - t - i - o - n",
+    "F - T - P - P - a - t - a - t - o - r",
+    "S - S - H - P - a - t - a - t - o - r",
+    "D - o - S - s - l - o - w - l - o - r - i - s",
+    "D - o - S - S - l - o - w - h - t - t - p - t - e - s - t",
+    "D - o - S - H - u - l - k",
+    "D - o - S - G - o - l - d - e - n - E - y - e",
+    "H - e - a - r - t - b - l - e - e - d"
+  ],
+  "label_counts": {
+    "B - E - N - I - G - N": 2273097,
+    "D - D - o - S": 128027,
+    "P - o - r - t - S - c - a - n": 158930,
+    "B - o - t": 1966,
+    "I - n - f - i - l - t - r - a - t - i - o - n": 36,
+    "W - e - b - A - t - t - a - c - k - B - r - u - t - e - F - o - r - c - e": 1507,
+    "W - e - b - A - t - t - a - c - k - X - S - S": 652,
+    "W - e - b - A - t - t - a - c - k - S - q - l - I - n - j - e - c - t - i - o - n": 21,
+    "F - T - P - P - a - t - a - t - o - r": 7938,
+    "S - S - H - P - a - t - a - t - o - r": 5897,
+    "D - o - S - s - l - o - w - l - o - r - i - s": 5796,
+    "D - o - S - S - l - o - w - h - t - t - p - t - e - s - t": 5499,
+    "D - o - S - H - u - l - k": 231073,
+    "D - o - S - G - o - l - d - e - n - E - y - e": 10293,
+    "H - e - a - r - t - b - l - e - e - d": 11
+  },
+  "per_file": {
+    "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv": {
+      "total_rows": 225745,
+      "nan_count": 4,
+      "inf_count": 64,
+      "label_distribution": {
+        "B - E - N - I - G - N": 97718,
+        "D - D - o - S": 128027
+      }
+    },
+    "Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv": {
+      "total_rows": 286467,
+      "nan_count": 15,
+      "inf_count": 727,
+      "label_distribution": {
+        "B - E - N - I - G - N": 127537,
+        "P - o - r - t - S - c - a - n": 158930
+      }
+    },
+    "Friday-WorkingHours-Morning.pcap_ISCX.csv": {
+      "total_rows": 191033,
+      "nan_count": 28,
+      "inf_count": 216,
+      "label_distribution": {
+        "B - E - N - I - G - N": 189067,
+        "B - o - t": 1966
+      }
+    },
+    "Monday-WorkingHours.pcap_ISCX.csv": {
+      "total_rows": 529918,
+      "nan_count": 64,
+      "inf_count": 810,
+      "label_distribution": {
+        "B - E - N - I - G - N": 529918
+      }
+    },
+    "Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv": {
+      "total_rows": 288602,
+      "nan_count": 18,
+      "inf_count": 396,
+      "label_distribution": {
+        "B - E - N - I - G - N": 288566,
+        "I - n - f - i - l - t - r - a - t - i - o - n": 36
+      }
+    },
+    "Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv": {
+      "total_rows": 170366,
+      "nan_count": 20,
+      "inf_count": 250,
+      "label_distribution": {
+        "B - E - N - I - G - N": 168186,
+        "W - e - b - A - t - t - a - c - k - B - r - u - t - e - F - o - r - c - e": 1507,
+        "W - e - b - A - t - t - a - c - k - X - S - S": 652,
+        "W - e - b - A - t - t - a - c - k - S - q - l - I - n - j - e - c - t - i - o - n": 21
+      }
+    },
+    "Tuesday-WorkingHours.pcap_ISCX.csv": {
+      "total_rows": 445909,
+      "nan_count": 201,
+      "inf_count": 327,
+      "label_distribution": {
+        "B - E - N - I - G - N": 432074,
+        "F - T - P - P - a - t - a - t - o - r": 7938,
+        "S - S - H - P - a - t - a - t - o - r": 5897
+      }
+    },
+    "Wednesday-workingHours.pcap_ISCX.csv": {
+      "total_rows": 692703,
+      "nan_count": 1008,
+      "inf_count": 1586,
+      "label_distribution": {
+        "B - E - N - I - G - N": 440031,
+        "D - o - S - s - l - o - w - l - o - r - i - s": 5796,
+        "D - o - S - S - l - o - w - h - t - t - p - t - e - s - t": 5499,
+        "D - o - S - H - u - l - k": 231073,
+        "D - o - S - G - o - l - d - e - n - E - y - e": 10293,
+        "H - e - a - r - t - b - l - e - e - d": 11
+      }
+    }
+  }
+}
